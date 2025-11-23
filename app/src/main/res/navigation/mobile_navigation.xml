@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.isetr.menufragapp.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_ajout_etudiant"
+        android:name="com.isetr.menufragapp.ui.ajout.AjoutEtudiantFragment"
+        android:label="@string/menu_ajout"
+        tools:layout="@layout/fragment_ajout_etudiant" >
+        
+        <!-- Navigation après ajout avec popUpTo pour éviter les conflits async -->
+        <action
+            android:id="@+id/action_nav_ajout_etudiant_to_nav_liste_etudiants"
+            app:destination="@id/nav_liste_etudiants"
+            app:popUpTo="@id/nav_ajout_etudiant"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_liste_etudiants"
+        android:name="com.isetr.menufragapp.ui.liste.ListeEtudiantsFragment"
+        android:label="@string/menu_liste"
+        tools:layout="@layout/fragment_liste_etudiants" >
+        
+        <!-- Navigation vers détails (Exercice 1) -->
+        <action
+            android:id="@+id/action_nav_liste_to_nav_detail"
+            app:destination="@id/nav_detail_etudiant"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/slide_out_right"
+            app:popEnterAnim="@android:anim/slide_in_left"
+            app:popExitAnim="@android:anim/slide_out_right" />
+    </fragment>
+
+    <!-- Fragment de détails (Exercice 1) -->
+    <fragment
+        android:id="@+id/nav_detail_etudiant"
+        android:name="com.isetr.menufragapp.ui.detail.DetailEtudiantFragment"
+        android:label="Détails Étudiant"
+        tools:layout="@layout/fragment_detail_etudiant" >
+        
+        <!-- Retour à la liste après suppression -->
+        <action
+            android:id="@+id/action_nav_detail_to_nav_liste"
+            app:destination="@id/nav_liste_etudiants"
+            app:popUpTo="@id/nav_liste_etudiants"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+</navigation>

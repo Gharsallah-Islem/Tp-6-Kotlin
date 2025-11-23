@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Deep Purple Theme -->
+    <color name="primary">#6200EA</color>
+    <color name="primary_dark">#4A00B0</color>
+    <color name="primary_light">#9D46FF</color>
+    <color name="primary_variant">#3700B3</color>
+    
+    <!-- Secondary Colors - Teal Accent -->
+    <color name="secondary">#00BCD4</color>
+    <color name="secondary_dark">#0097A7</color>
+    <color name="secondary_light">#B2EBF2</color>
+    
+    <!-- Background & Surface -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F8F8F8</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Accent & Highlights -->
+    <color name="accent">#E91E63</color>
+    <color name="highlight">#FFC107</color>
+    
+    <!-- Gradients (start colors) -->
+    <color name="gradient_start">#6200EA</color>
+    <color name="gradient_end">#9D46FF</color>
+    
+    <!-- Dividers & Borders -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#BDBDBD</color>
+    
+    <!-- Transparent Overlays -->
+    <color name="overlay_light">#14000000</color>
+    <color name="overlay_dark">#40000000</color>
+    
+    <!-- Card & Elevation -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E8E8E8</color>
+    
+    <!-- Avatar Background Variants -->
+    <color name="avatar_purple">#E1BEE7</color>
+    <color name="avatar_blue">#BBDEFB</color>
+    <color name="avatar_green">#C8E6C9</color>
+    <color name="avatar_orange">#FFE0B2</color>
+    
+    <!-- Standard Colors (for compatibility) -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Legacy colors for backward compatibility -->
+    <color name="teal_200">#03DAC5</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_700">#3700B3</color>
+</resources>
